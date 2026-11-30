@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:28:25.452Z",
+  "updatedAt": "2026-11-30T23:05:36.484Z",
   "companies": [
     {
       "name": "RBC",
@@ -9,7 +9,7 @@
         {
           "title": "Senior Business Analyst",
           "location": "TORONTO, Ontario, Canada",
-          "postedAt": "2026-11-23T18:23:48.934Z",
+          "postedAt": "2026-11-23T23:00:26.261Z",
           "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Digital-Product-Owner-1_R-0000193371",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -17,34 +17,26 @@
         {
           "title": "Lead Business Systems Analyst",
           "location": "TORONTO, Ontario, Canada",
-          "postedAt": "2026-11-09T18:23:50.717Z",
+          "postedAt": "2026-11-09T23:00:28.484Z",
           "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Lead-Business-Systems-Analyst_R-0000192140-1",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
         },
         {
+          "title": "Senior Business Product Owner, Client Reporting",
+          "location": "TORONTO, Ontario, Canada",
+          "postedAt": "2026-11-30T23:00:25.537Z",
+          "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Business-Product-Owner--Client-Reporting_R-0000193816-1",
+          "priority": 4,
+          "role": "Product Owner"
+        },
+        {
           "title": "Sr. Product Owner, Trading & Market Data",
           "location": "TORONTO, Ontario, Canada",
-          "postedAt": "2026-11-26T18:23:48.392Z",
+          "postedAt": "2026-11-26T23:00:25.537Z",
           "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Sr-Product-Owner--Trading---Market-Data_R-0000193122-2",
           "priority": 4,
           "role": "Product Owner"
-        },
-        {
-          "title": "Lead Technical Product Owner",
-          "location": "TORONTO, Ontario, Canada",
-          "postedAt": "2026-11-18T18:23:50.017Z",
-          "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Lead-Technical-Product-Owner_R-0000192957-1",
-          "priority": 4,
-          "role": "Product Owner"
-        },
-        {
-          "title": "Senior Manager, Strategic Execution and Data Transformation",
-          "location": "TORONTO, Ontario, Canada",
-          "postedAt": "2026-10-30T18:23:53.872Z",
-          "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Manager--Strategic-Execution-and-Data-Transformation_R-0000182714-1",
-          "priority": 8,
-          "role": "Data/Technology Transformation BA"
         }
       ]
     },
@@ -54,9 +46,25 @@
       "status": "ok",
       "jobs": [
         {
+          "title": "Sr. Business Systems Analyst, TD Securities",
+          "location": "Toronto, Ontario",
+          "postedAt": "2026-11-30T23:00:46.306Z",
+          "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Sr-Business-Systems-Analyst--TD-Securities_R_1517199-1",
+          "priority": 3,
+          "role": "Senior Business Analyst, Technology"
+        },
+        {
+          "title": "Sr. Business Systems Analyst, TD Securities",
+          "location": "Toronto, Ontario",
+          "postedAt": "2026-11-30T23:00:46.306Z",
+          "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Sr-Business-Systems-Analyst--TD-Securities_R_1511869",
+          "priority": 3,
+          "role": "Senior Business Analyst, Technology"
+        },
+        {
           "title": "Sr. Business Systems Analyst Specialist, TD Securities",
           "location": "Toronto, Ontario",
-          "postedAt": "2026-11-26T18:24:05.173Z",
+          "postedAt": "2026-11-30T23:00:46.306Z",
           "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Sr-Business-Systems-Analyst-Specialist--TD-Securities_R_1513631",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -64,7 +72,7 @@
         {
           "title": "Senior Business Analyst",
           "location": "2 Locations",
-          "postedAt": "2026-11-26T18:24:03.132Z",
+          "postedAt": "2026-11-26T23:00:43.677Z",
           "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Business-Analyst_R_1514975-1",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -72,24 +80,8 @@
         {
           "title": "Business Systems Analyst Specialist",
           "location": "Toronto, Ontario",
-          "postedAt": "2026-11-25T18:24:05.173Z",
+          "postedAt": "2026-11-25T23:00:46.306Z",
           "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Business-Systems-Analyst-Specialist_R_1523020",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
-        },
-        {
-          "title": "Sr. Business Systems Analyst",
-          "location": "Toronto, Ontario",
-          "postedAt": "2026-11-25T18:24:05.173Z",
-          "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Sr-Business-Systems-Analyst_R_1518792",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
-        },
-        {
-          "title": "Sr. Business Systems Analyst, TD Securities",
-          "location": "Toronto, Ontario",
-          "postedAt": "2026-11-25T18:24:05.173Z",
-          "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Sr-Business-Systems-Analyst--TD-Securities_R_1517199-1",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
         }
@@ -103,23 +95,23 @@
         {
           "title": "Senior Business Analyst, Commercial Risk Data",
           "location": "Toronto, ON, CAN",
-          "postedAt": "2026-11-12T18:24:28.937Z",
+          "postedAt": "2026-11-12T23:01:14.200Z",
           "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Business-Analyst--Commercial-Risk-Data_R260029363",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
         },
         {
-          "title": "Senior Business Analyst, Loan Servicing Technology",
+          "title": "Senior Digital Product Owner, Content Platform & AI Enablement",
           "location": "Toronto, ON, CAN",
-          "postedAt": "2026-10-30T18:24:28.937Z",
-          "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Business-Analyst--Loan-Servicing-Technology_R260029892",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
+          "postedAt": "2026-11-30T23:01:09.060Z",
+          "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Digital-Product-Owner--Content-Platform---AI-Enablement_R260032534",
+          "priority": 4,
+          "role": "Product Owner"
         },
         {
           "title": "Senior Digital Product Owner",
           "location": "Toronto, ON, CAN",
-          "postedAt": "2026-11-27T18:24:24.386Z",
+          "postedAt": "2026-11-27T23:01:12.026Z",
           "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Digital-Product-Owner_R260031473",
           "priority": 4,
           "role": "Product Owner"
@@ -127,7 +119,7 @@
         {
           "title": "Digital Product Manager",
           "location": "Toronto, ON, CAN",
-          "postedAt": "2026-11-26T18:24:26.308Z",
+          "postedAt": "2026-11-26T23:01:12.026Z",
           "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Digital-Product-Manager_R260031699",
           "priority": 12,
           "role": "Digital Product Manager"
@@ -135,7 +127,7 @@
         {
           "title": "Product Manager, Home Financing",
           "location": "Toronto, ON, CAN",
-          "postedAt": "2026-11-26T18:24:26.308Z",
+          "postedAt": "2026-11-26T23:01:12.026Z",
           "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Manager--Home-Financing_R260032503",
           "priority": 14,
           "role": "Product Manager"
@@ -150,7 +142,7 @@
         {
           "title": "Director, Product Owner, Release & Operations Management",
           "location": "Toronto, ON",
-          "postedAt": "2026-11-26T18:24:45.550Z",
+          "postedAt": "2026-11-26T23:01:31.060Z",
           "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Director--Product-Owner--Release---Operations-Management_2621781-1",
           "priority": 4,
           "role": "Product Owner"
@@ -158,7 +150,7 @@
         {
           "title": "Senior Product Owner, AI Product Development Lifecycle, Wealth",
           "location": "Toronto, ON",
-          "postedAt": "2026-11-25T18:24:45.550Z",
+          "postedAt": "2026-11-25T23:01:31.060Z",
           "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Senior-Product-Owner--AI-Product-Development-Lifecycle--Wealth_2624153",
           "priority": 4,
           "role": "Product Owner"
@@ -166,7 +158,7 @@
         {
           "title": "Senior Product Owner, Forward Deployed (Client Experience), Wealth Labs",
           "location": "Toronto, ON",
-          "postedAt": "2026-11-24T18:24:45.550Z",
+          "postedAt": "2026-11-24T23:01:31.060Z",
           "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Senior-Product-Owner--Forward-Deployed--Client-Experience---Wealth-Labs_2624140",
           "priority": 4,
           "role": "Product Owner"
@@ -174,16 +166,16 @@
         {
           "title": "Senior Product Owner, Forward Deployed (Advisor and Platform Enablement) - Wealth",
           "location": "Toronto, ON",
-          "postedAt": "2026-11-24T18:24:45.550Z",
+          "postedAt": "2026-11-24T23:01:31.060Z",
           "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Senior-Product-Owner--Forward-Deployed--Advisor-and-Platform-Enablement----Wealth_2624124",
           "priority": 4,
           "role": "Product Owner"
         },
         {
-          "title": "Sr. Director/Product Owner, Payment Servicing Platform (PSP) Enablement & Delivery",
+          "title": "Senior Director, Product Owner, Simplii and Insurance Data",
           "location": "Toronto, ON",
-          "postedAt": "2026-11-23T18:24:45.550Z",
-          "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Agile-Product-Owner-II_2618521",
+          "postedAt": "2026-11-17T23:01:31.060Z",
+          "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Senior-Director--Product-Owner--Simplii-and-Insurance-Data_2623458",
           "priority": 4,
           "role": "Product Owner"
         }
@@ -194,22 +186,6 @@
       "careersUrl": "https://jobs.scotiabank.com",
       "status": "ok",
       "jobs": [
-        {
-          "title": "Technical Business Analyst (xVA Technology)",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
-          "postedAt": "2026-11-28T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-%28xVA-Technology%29-ON-M5H-1H1/606659917/",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
-        },
-        {
-          "title": "Manager, Product Owner",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1A1",
-          "postedAt": "2026-11-27T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Manager%2C-Product-Owner-ON-M5H-1A1/606983217/",
-          "priority": 4,
-          "role": "Product Owner"
-        },
         {
           "title": "Virtual Workspace Engineering Director / Product Owner",
           "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
@@ -234,10 +210,18 @@
         {
           "title": "Head of Domestic Payments, Senior Product Manager – Canada",
           "location": "Toronto - Canada",
-          "postedAt": "2026-10-30T18:25:14.105Z",
+          "postedAt": "2026-10-31T23:02:03.491Z",
           "url": "https://citi.wd5.myworkdayjobs.com/2/job/Toronto---Canada/Head-of-Domestic-Payments--Senior-Product-Manager---Canada_26998150",
           "priority": 11,
           "role": "Senior Product Manager"
+        },
+        {
+          "title": "Deposit Account Control Agreement (DACA) Product Manager, AVP, Liquidity Management Services",
+          "location": "Toronto - Canada",
+          "postedAt": "2026-11-30T23:02:03.491Z",
+          "url": "https://citi.wd5.myworkdayjobs.com/2/job/Toronto---Canada/Deposit-Account-Control-Agreement--DACA--Product-Manager--AVP--Liquidity-Management-Services_261009160",
+          "priority": 14,
+          "role": "Product Manager"
         }
       ]
     },
@@ -253,9 +237,17 @@
       "status": "ok",
       "jobs": [
         {
+          "title": "Senior Technology Product Owner Cross-border/Wires payments",
+          "location": "3 Locations",
+          "postedAt": "2026-11-30T23:02:44.810Z",
+          "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Jersey-City/Senior-Technology-Product-Owner-Cross-border-Wires-payments_26030302",
+          "priority": 4,
+          "role": "Product Owner"
+        },
+        {
           "title": "Agile Product Owner – Document AI",
           "location": "10 Locations",
-          "postedAt": "2026-11-23T18:25:54.510Z",
+          "postedAt": "2026-11-23T23:02:45.463Z",
           "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Agile-Product-Owner---Document-AI_26037345",
           "priority": 4,
           "role": "Product Owner"
@@ -263,32 +255,24 @@
         {
           "title": "Product Owner- Tech Delivery",
           "location": "2 Locations",
-          "postedAt": "2026-11-23T18:25:54.510Z",
+          "postedAt": "2026-11-23T23:02:45.463Z",
           "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Product-Owner--Tech-Delivery_26043500",
           "priority": 4,
           "role": "Product Owner"
         },
         {
+          "title": "Merchant Credit Approval Product Manager Leader",
+          "location": "3 Locations",
+          "postedAt": "2026-11-30T23:02:43.441Z",
+          "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Merchant-Credit-Approval-Product-Manager-Leader_26044169",
+          "priority": 14,
+          "role": "Product Manager"
+        },
+        {
           "title": "Global Financial Crimes Product Manager",
           "location": "6 Locations",
-          "postedAt": "2026-11-23T18:25:54.510Z",
+          "postedAt": "2026-11-23T23:02:45.463Z",
           "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Global-Financial-Crimes-Product-Manager_26032001-2",
-          "priority": 14,
-          "role": "Product Manager"
-        },
-        {
-          "title": "Product Manager – Tranformation, Initiatives and Process Office",
-          "location": "8 Locations",
-          "postedAt": "2026-11-19T18:25:55.102Z",
-          "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Newark/Product-Manager---Tranformation--Initiatives-and-Process-Office_26041504-1",
-          "priority": 14,
-          "role": "Product Manager"
-        },
-        {
-          "title": "Product Manager - Vaulting",
-          "location": "4 Locations",
-          "postedAt": "2026-11-18T18:25:55.102Z",
-          "url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Plano/Product-Manager---Vaulting_26034523",
           "priority": 14,
           "role": "Product Manager"
         }
@@ -379,7 +363,7 @@
         {
           "title": "Senior Business Analyst – Trade Surveillance and Compliance",
           "location": "2 Locations",
-          "postedAt": "2026-10-30T18:26:46.420Z",
+          "postedAt": "2026-10-31T23:03:40.642Z",
           "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/IND-PUNE-FL7/Senior-Business-Analyst---Trade-Surveillance-and-Compliance_JR0310747",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -387,7 +371,7 @@
         {
           "title": "Business Systems Analyst Sr Lead",
           "location": "2 Locations",
-          "postedAt": "2026-10-30T18:26:46.420Z",
+          "postedAt": "2026-10-31T23:03:40.642Z",
           "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Business-Systems-Analyst-Sr-Lead_JR0309807-1",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -395,7 +379,7 @@
         {
           "title": "Loanet Product Owner",
           "location": "2 Locations",
-          "postedAt": "2026-11-24T18:26:42.580Z",
+          "postedAt": "2026-11-24T23:03:37.098Z",
           "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-NY-NYC-Virtual/Loanet-Product-Owner_JR0311043",
           "priority": 4,
           "role": "Product Owner"
@@ -403,7 +387,7 @@
         {
           "title": "Commercial Product Manager I, FIS University Program",
           "location": "2 Locations",
-          "postedAt": "2026-11-24T18:26:42.580Z",
+          "postedAt": "2026-11-24T23:03:37.098Z",
           "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Commercial-Product-Manager-I--FIS-University-Program_JR0311223",
           "priority": 14,
           "role": "Product Manager"
@@ -424,7 +408,7 @@
         {
           "title": "Senior Business Systems Analyst - API's",
           "location": "3 Locations",
-          "postedAt": "2026-10-30T18:26:58.391Z",
+          "postedAt": "2026-10-31T23:03:52.670Z",
           "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/DENVER-COLORADO/Senior-Business-Systems-Analyst---API-s_R0077070-1",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -432,7 +416,7 @@
         {
           "title": "Product Analyst I",
           "location": "3 Locations",
-          "postedAt": "2026-10-30T18:26:59.311Z",
+          "postedAt": "2026-10-31T23:03:53.710Z",
           "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/CINCINNATI-OHIO/Product-Analyst-I_R0076462",
           "priority": 9,
           "role": "Business Systems/Product Analyst"
@@ -440,7 +424,7 @@
         {
           "title": "Senior Product Manager- Payments - Exp 4-7 years- Pune",
           "location": "2 Locations",
-          "postedAt": "2026-11-20T18:26:55.445Z",
+          "postedAt": "2026-11-20T23:03:49.486Z",
           "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-Product-Manager--Payments---Exp-4-7-years--Pune_R0078077",
           "priority": 11,
           "role": "Senior Product Manager"
@@ -448,7 +432,7 @@
         {
           "title": "Sr. Product Manager",
           "location": "2 Locations",
-          "postedAt": "2026-11-10T18:26:57.469Z",
+          "postedAt": "2026-11-10T23:03:51.620Z",
           "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ALPHARETTA-GEORGIA/Sr-Product-Manager_R0075934",
           "priority": 14,
           "role": "Product Manager"
@@ -456,7 +440,7 @@
         {
           "title": "Head of IAM Product Strategy",
           "location": "3 Locations",
-          "postedAt": "2026-10-30T18:27:00.318Z",
+          "postedAt": "2026-10-31T23:03:55.012Z",
           "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/CINCINNATI-OHIO/Head-of-IAM-Strategy---Risk_R0075427",
           "priority": 16,
           "role": "Product Strategy"
@@ -469,17 +453,33 @@
       "status": "ok",
       "jobs": [
         {
-          "title": "Technical Product Manager Lead",
-          "location": "3 Locations",
-          "postedAt": "2026-11-18T18:27:05.539Z",
-          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Technical-Product-Manager-Lead_R0137862",
-          "priority": 1,
-          "role": "Technology Product Manager"
+          "title": "Lead Product Manager, Loyalty in Payments",
+          "location": "2 Locations",
+          "postedAt": "2026-11-30T23:04:03.961Z",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Lead-Product-Manager--Loyalty-in-Payments_R0139370",
+          "priority": 14,
+          "role": "Product Manager"
+        },
+        {
+          "title": "Lead Product Manager, Loyalty in New Markets",
+          "location": "2 Locations",
+          "postedAt": "2026-11-30T23:04:03.961Z",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Lead-Product-Manager--Loyalty-in-New-Markets_R0139371",
+          "priority": 14,
+          "role": "Product Manager"
+        },
+        {
+          "title": "Lead Product Manager - Financial Services",
+          "location": "2 Locations",
+          "postedAt": "2026-11-30T23:04:02.788Z",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Lead-Product-Manager---Financial-Services_R0139415",
+          "priority": 14,
+          "role": "Product Manager"
         },
         {
           "title": "Lead Product Manager, Venmo Deposits & Funds In",
           "location": "3 Locations",
-          "postedAt": "2026-11-24T18:27:06.445Z",
+          "postedAt": "2026-11-24T23:04:03.961Z",
           "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Product-Manager--Venmo-Deposits---Funds-In_R0138998",
           "priority": 14,
           "role": "Product Manager"
@@ -487,24 +487,8 @@
         {
           "title": "Sr Product Manager, Technical",
           "location": "4 Locations",
-          "postedAt": "2026-11-13T18:27:05.539Z",
+          "postedAt": "2026-11-13T23:04:02.788Z",
           "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Scottsdale-Arizona-United-States-of-America/Sr-Product-Manager--Technical_R0139095",
-          "priority": 14,
-          "role": "Product Manager"
-        },
-        {
-          "title": "Senior Lead Product Manager, Developer Platform",
-          "location": "4 Locations",
-          "postedAt": "2026-10-30T18:27:06.445Z",
-          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Lead-Product-Manager--Developer-Platform_R0138233",
-          "priority": 14,
-          "role": "Product Manager"
-        },
-        {
-          "title": "Senior Lead Product Manager, Decisioning Platform",
-          "location": "3 Locations",
-          "postedAt": "2026-10-30T18:27:06.445Z",
-          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Lead-Product-Manager_R0138343",
           "priority": 14,
           "role": "Product Manager"
         }
@@ -518,7 +502,7 @@
         {
           "title": "Director, Product Operations - Disputes Modernization & Customer Migration (Multiple Openings)",
           "location": "2 Locations",
-          "postedAt": "2026-10-30T18:27:50.045Z",
+          "postedAt": "2026-10-31T23:04:57.767Z",
           "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada-Ethoca/Director--Product-Operations---Disputes-Modernization---Customer-Migration--Multiple-Openings-_R-288569",
           "priority": 15,
           "role": "Product Operations"
@@ -621,7 +605,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-11T18:28:20.356Z",
+          "postedAt": "2026-11-11T23:05:30.899Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -629,7 +613,7 @@
         {
           "title": "Product Manager - License and Entitlement Operations",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-03T18:28:19.376Z",
+          "postedAt": "2026-11-03T23:05:29.886Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Manager--Product--Pricing---Integrations-Operations_JR366033",
           "priority": 14,
           "role": "Product Manager"
