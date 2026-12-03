@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:25:13.031Z",
+  "updatedAt": "2026-12-03T12:10:24.533Z",
   "companies": [
     {
       "name": "RBC",
@@ -19,7 +19,7 @@
       "name": "BMO",
       "careersUrl": "https://bmo.wd3.myworkdayjobs.com/External",
       "status": "error",
-      "error": "HTTP 429 from bmo.wd3.myworkdayjobs.com",
+      "error": "fetch failed",
       "jobs": []
     },
     {
