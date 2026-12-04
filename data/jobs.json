@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:10:24.533Z",
+  "updatedAt": "2026-12-04T18:34:19.443Z",
   "companies": [
     {
       "name": "RBC",
@@ -19,7 +19,7 @@
       "name": "BMO",
       "careersUrl": "https://bmo.wd3.myworkdayjobs.com/External",
       "status": "error",
-      "error": "fetch failed",
+      "error": "HTTP 429 from bmo.wd3.myworkdayjobs.com",
       "jobs": []
     },
     {
@@ -35,20 +35,36 @@
       "status": "ok",
       "jobs": [
         {
-          "title": "Business Systems Analyst - Transfer Agency Operations",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H1B6",
-          "postedAt": "2026-12-01T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Business-Systems-Analyst-Transfer-Agency-Operations-ON-M5H1B6/606716817/",
+          "title": "Senior Business Analyst (12-Month Contract)",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 4A9",
+          "postedAt": "2026-12-03T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Business-Analyst-%2812-Month-Contract%29-ON-M5H-4A9/608672217/",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
         },
         {
-          "title": "Senior Product Manager, Cloud Security",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
-          "postedAt": "2026-12-02T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Manager%2C-Cloud-Security-ON-M5H-1H1/603387717/",
-          "priority": 11,
-          "role": "Senior Product Manager"
+          "title": "Technical Business Analyst",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
+          "postedAt": "2026-12-03T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-ON-M1L-4S2/608655717/",
+          "priority": 3,
+          "role": "Senior Business Analyst, Technology"
+        },
+        {
+          "title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
+          "postedAt": "2026-12-04T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/",
+          "priority": 7,
+          "role": "Banking Technology Consultant"
+        },
+        {
+          "title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
+          "postedAt": "2026-12-04T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/",
+          "priority": 7,
+          "role": "Banking Technology Consultant"
         }
       ]
     },
@@ -200,7 +216,16 @@
       "name": "Wealthsimple",
       "careersUrl": "https://jobs.ashbyhq.com/wealthsimple",
       "status": "ok",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Senior Product Manager, Clients & Accounts",
+          "location": "Remote (Canada)",
+          "postedAt": "2026-12-04T13:51:56.899+00:00",
+          "url": "https://jobs.ashbyhq.com/wealthsimple/b6df1708-ebd6-4699-a31e-c6a1f346b0d1",
+          "priority": 11,
+          "role": "Senior Product Manager"
+        }
+      ]
     },
     {
       "name": "KOHO",
