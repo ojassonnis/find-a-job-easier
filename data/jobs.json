@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:34:19.443Z",
+  "updatedAt": "2026-12-05T18:32:03.920Z",
   "companies": [
     {
       "name": "RBC",
@@ -297,9 +297,25 @@
     {
       "name": "Salesforce",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-      "status": "error",
-      "error": "HTTP 429 from salesforce.wd12.myworkdayjobs.com",
-      "jobs": []
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Q2C Senior Business Analyst",
+          "location": "Canada - Toronto",
+          "postedAt": "2026-11-11T18:31:58.957Z",
+          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
+          "priority": 3,
+          "role": "Senior Business Analyst, Technology"
+        },
+        {
+          "title": "Product Manager - License and Entitlement Operations",
+          "location": "Canada - Toronto",
+          "postedAt": "2026-11-05T18:31:58.048Z",
+          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Manager--Product--Pricing---Integrations-Operations_JR366033",
+          "priority": 14,
+          "role": "Product Manager"
+        }
+      ]
     }
   ]
 }
