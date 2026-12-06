@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:32:03.920Z",
+  "updatedAt": "2026-12-06T18:24:51.535Z",
   "companies": [
     {
       "name": "RBC",
@@ -49,22 +49,6 @@
           "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-ON-M1L-4S2/608655717/",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
-        },
-        {
-          "title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
-          "postedAt": "2026-12-04T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/",
-          "priority": 7,
-          "role": "Banking Technology Consultant"
-        },
-        {
-          "title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
-          "postedAt": "2026-12-04T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/",
-          "priority": 7,
-          "role": "Banking Technology Consultant"
         }
       ]
     },
@@ -302,7 +286,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-11T18:31:58.957Z",
+          "postedAt": "2026-11-11T18:24:46.557Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -310,7 +294,7 @@
         {
           "title": "Product Manager - License and Entitlement Operations",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-05T18:31:58.048Z",
+          "postedAt": "2026-11-06T18:24:45.629Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Manager--Product--Pricing---Integrations-Operations_JR366033",
           "priority": 14,
           "role": "Product Manager"
