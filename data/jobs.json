@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:24:51.535Z",
+  "updatedAt": "2026-12-07T23:29:03.016Z",
   "companies": [
     {
       "name": "RBC",
@@ -39,14 +39,6 @@
           "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 4A9",
           "postedAt": "2026-12-03T00:00:00.000Z",
           "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Business-Analyst-%2812-Month-Contract%29-ON-M5H-4A9/608672217/",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
-        },
-        {
-          "title": "Technical Business Analyst",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
-          "postedAt": "2026-12-03T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-ON-M1L-4S2/608655717/",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
         }
@@ -286,7 +278,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-11T18:24:46.557Z",
+          "postedAt": "2026-11-11T23:28:57.824Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
@@ -294,7 +286,7 @@
         {
           "title": "Product Manager - License and Entitlement Operations",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-06T18:24:45.629Z",
+          "postedAt": "2026-11-07T23:28:56.856Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Manager--Product--Pricing---Integrations-Operations_JR366033",
           "priority": 14,
           "role": "Product Manager"
