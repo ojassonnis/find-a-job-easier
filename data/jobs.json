@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:58:56.446Z",
+  "updatedAt": "2026-12-12T02:59:04.475Z",
   "companies": [
     {
       "name": "RBC",
@@ -68,7 +68,8 @@
     {
       "name": "JPMorgan Chase",
       "careersUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTP 302 from jpmc.fa.oraclecloud.com",
       "jobs": []
     },
     {
@@ -286,7 +287,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-12T02:58:51.066Z",
+          "postedAt": "2026-11-12T02:58:59.569Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
