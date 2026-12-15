@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:29:32.326Z",
+  "updatedAt": "2026-12-15T07:13:26.522Z",
   "companies": [
     {
       "name": "RBC",
@@ -35,12 +35,28 @@
       "status": "ok",
       "jobs": [
         {
+          "title": "Business Systems Analyst Associate",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
+          "postedAt": "2026-12-15T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Business-Systems-Analyst-Associate-ON-M1L-4S2/608059217/",
+          "priority": 3,
+          "role": "Senior Business Analyst, Technology"
+        },
+        {
           "title": "Senior Business Systems Analyst",
           "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
           "postedAt": "2026-12-11T00:00:00.000Z",
           "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Business-Systems-Analyst-ON-M5H-1H1/607964517/",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
+        },
+        {
+          "title": "Senior Manager, Product Owner",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1A1",
+          "postedAt": "2026-12-14T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Manager%2C-Product-Owner-ON-M5H-1A1/608974117/",
+          "priority": 4,
+          "role": "Product Owner"
         },
         {
           "title": "Senior Product Owner, Open Banking, Global Transaction Banking (12-Month Contract) - Toronto",
@@ -286,7 +302,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-14T01:29:27.416Z",
+          "postedAt": "2026-11-15T07:13:21.435Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
