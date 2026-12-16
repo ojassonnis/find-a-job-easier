@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:37:51.934Z",
+  "updatedAt": "2026-12-16T19:44:56.805Z",
   "companies": [
     {
       "name": "RBC",
@@ -57,6 +57,14 @@
           "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Owner%2C-Open-Banking%2C-Global-Transaction-Banking-%2812-Month-Contract%29-Toronto-ON-M5H-4A9/608882617/",
           "priority": 4,
           "role": "Product Owner"
+        },
+        {
+          "title": "Product Manager, Cloud Security",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
+          "postedAt": "2026-12-16T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Product-Manager%2C-Cloud-Security-ON-M5H-1H1/609048717/",
+          "priority": 14,
+          "role": "Product Manager"
         }
       ]
     },
@@ -294,7 +302,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-16T04:37:46.893Z",
+          "postedAt": "2026-11-16T19:44:51.847Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
