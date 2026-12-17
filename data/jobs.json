@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:44:56.805Z",
+  "updatedAt": "2026-12-17T16:11:01.590Z",
   "companies": [
     {
       "name": "RBC",
@@ -35,10 +35,10 @@
       "status": "ok",
       "jobs": [
         {
-          "title": "Business Systems Analyst Associate",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
-          "postedAt": "2026-12-15T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Business-Systems-Analyst-Associate-ON-M1L-4S2/608059217/",
+          "title": "Technical Business Analyst",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5C2V9",
+          "postedAt": "2026-12-17T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-ON-M5C2V9/607197017/",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
         },
@@ -51,20 +51,12 @@
           "role": "Senior Business Analyst, Technology"
         },
         {
-          "title": "Senior Product Owner, Open Banking, Global Transaction Banking (12-Month Contract) - Toronto",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 4A9",
-          "postedAt": "2026-12-10T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Owner%2C-Open-Banking%2C-Global-Transaction-Banking-%2812-Month-Contract%29-Toronto-ON-M5H-4A9/608882617/",
-          "priority": 4,
-          "role": "Product Owner"
-        },
-        {
-          "title": "Product Manager, Cloud Security",
+          "title": "Senior Product Manager, Decisioning & Orchestration",
           "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
-          "postedAt": "2026-12-16T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Product-Manager%2C-Cloud-Security-ON-M5H-1H1/609048717/",
-          "priority": 14,
-          "role": "Product Manager"
+          "postedAt": "2026-12-17T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Manager%2C-Decisioning-&amp;-Orchestration-ON-M5H-1H1/606305717/",
+          "priority": 11,
+          "role": "Senior Product Manager"
         }
       ]
     },
@@ -84,7 +76,8 @@
     {
       "name": "JPMorgan Chase",
       "careersUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTP 302 from jpmc.fa.oraclecloud.com",
       "jobs": []
     },
     {
@@ -302,7 +295,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-16T19:44:51.847Z",
+          "postedAt": "2026-11-17T16:10:55.928Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
