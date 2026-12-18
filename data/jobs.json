@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:11:01.590Z",
+  "updatedAt": "2026-12-18T16:01:01.001Z",
   "companies": [
     {
       "name": "RBC",
@@ -112,6 +112,14 @@
       "status": "ok",
       "jobs": [
         {
+          "title": "AI Transformation Lead, Marketing",
+          "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+          "postedAt": "2026-12-17T14:58:09-05:00",
+          "url": "https://stripe.com/jobs/search?gh_jid=8499408",
+          "priority": 6,
+          "role": "Technology Transformation"
+        },
+        {
           "title": "Product Manager, Stripe Business Network",
           "location": "NYC, SSF, SEA, Chicago, Toronto, US-Remote",
           "postedAt": "2026-11-24T11:41:54-05:00",
@@ -140,14 +148,6 @@
           "location": "Toronto, Canada",
           "postedAt": "2026-10-28T15:58:01-04:00",
           "url": "https://stripe.com/jobs/search?gh_jid=8331852",
-          "priority": 14,
-          "role": "Product Manager"
-        },
-        {
-          "title": "Staff Product Manager, Mobile",
-          "location": "New York City, Toronto, Chicago, EMEA, or Remote",
-          "postedAt": "2026-09-09T13:11:56-04:00",
-          "url": "https://stripe.com/jobs/search?gh_jid=8140438",
           "priority": 14,
           "role": "Product Manager"
         }
@@ -295,7 +295,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-17T16:10:55.928Z",
+          "postedAt": "2026-11-18T16:00:54.934Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
