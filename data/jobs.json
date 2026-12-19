@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:01:01.001Z",
+  "updatedAt": "2026-12-19T15:16:49.509Z",
   "companies": [
     {
       "name": "RBC",
@@ -43,12 +43,12 @@
           "role": "Senior Business Analyst, Technology"
         },
         {
-          "title": "Senior Business Systems Analyst",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
-          "postedAt": "2026-12-11T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Business-Systems-Analyst-ON-M5H-1H1/607964517/",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
+          "title": "Senior Product Manager, Liquidity Management Services, GTB - Toronto (18-month contract)",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 0B4",
+          "postedAt": "2026-12-19T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Manager%2C-Liquidity-Management-Services%2C-GTB-Toronto-%2818-month-contract%29-ON-M5H-0B4/608230617/",
+          "priority": 11,
+          "role": "Senior Product Manager"
         },
         {
           "title": "Senior Product Manager, Decisioning & Orchestration",
@@ -76,8 +76,7 @@
     {
       "name": "JPMorgan Chase",
       "careersUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
-      "status": "error",
-      "error": "HTTP 302 from jpmc.fa.oraclecloud.com",
+      "status": "ok",
       "jobs": []
     },
     {
@@ -295,7 +294,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-18T16:00:54.934Z",
+          "postedAt": "2026-11-19T15:16:44.516Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
