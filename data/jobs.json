@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:16:49.509Z",
+  "updatedAt": "2026-12-20T15:30:28.678Z",
   "companies": [
     {
       "name": "RBC",
@@ -35,12 +35,12 @@
       "status": "ok",
       "jobs": [
         {
-          "title": "Technical Business Analyst",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5C2V9",
-          "postedAt": "2026-12-17T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-ON-M5C2V9/607197017/",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
+          "title": "Director, Platform Product Owner",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
+          "postedAt": "2026-12-20T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Director%2C-Platform-Product-Owner-ON-M5H-1H1/606446817/",
+          "priority": 4,
+          "role": "Product Owner"
         },
         {
           "title": "Senior Product Manager, Liquidity Management Services, GTB - Toronto (18-month contract)",
@@ -294,7 +294,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-19T15:16:44.516Z",
+          "postedAt": "2026-11-20T15:30:23.905Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
