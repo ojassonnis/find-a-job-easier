@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:30:28.678Z",
+  "updatedAt": "2026-12-21T19:38:22.142Z",
   "companies": [
     {
       "name": "RBC",
@@ -34,6 +34,14 @@
       "careersUrl": "https://jobs.scotiabank.com",
       "status": "ok",
       "jobs": [
+        {
+          "title": "Senior Business Systems Analyst",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 4A9",
+          "postedAt": "2026-12-21T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Business-Systems-Analyst-ON-M5H-4A9/609160017/",
+          "priority": 3,
+          "role": "Senior Business Analyst, Technology"
+        },
         {
           "title": "Director, Platform Product Owner",
           "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
@@ -294,7 +302,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-20T15:30:23.905Z",
+          "postedAt": "2026-11-21T19:38:16.660Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
