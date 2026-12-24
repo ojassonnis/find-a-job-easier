@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:57:49.284Z",
+  "updatedAt": "2026-12-24T16:56:30.198Z",
   "companies": [
     {
       "name": "RBC",
@@ -49,6 +49,14 @@
           "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Manager%2C-Liquidity-Management-Services%2C-GTB-Toronto-%2818-month-contract%29-ON-M5H-0B4/608230617/",
           "priority": 11,
           "role": "Senior Product Manager"
+        },
+        {
+          "title": "Senior AI Security Product Manager",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
+          "postedAt": "2026-12-24T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-AI-Security-Product-Manager-ON/609256317/",
+          "priority": 14,
+          "role": "Product Manager"
         }
       ]
     },
@@ -68,7 +76,8 @@
     {
       "name": "JPMorgan Chase",
       "careersUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTP 302 from jpmc.fa.oraclecloud.com",
       "jobs": []
     },
     {
@@ -286,7 +295,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-23T16:57:44.200Z",
+          "postedAt": "2026-11-24T16:56:24.762Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
