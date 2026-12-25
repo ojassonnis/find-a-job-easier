@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:56:30.198Z",
+  "updatedAt": "2026-12-25T16:57:57.810Z",
   "companies": [
     {
       "name": "RBC",
@@ -35,20 +35,20 @@
       "status": "ok",
       "jobs": [
         {
+          "title": "Virtual Workspace Engineering Director / Product Owner",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
+          "postedAt": "2026-12-25T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Virtual-Workspace-Engineering-Director-Product-Owner-ON-M1L-4S2/608441417/",
+          "priority": 4,
+          "role": "Product Owner"
+        },
+        {
           "title": "Director, Platform Product Owner",
           "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
           "postedAt": "2026-12-20T00:00:00.000Z",
           "url": "https://jobs.scotiabank.com/job/Toronto-Director%2C-Platform-Product-Owner-ON-M5H-1H1/606446817/",
           "priority": 4,
           "role": "Product Owner"
-        },
-        {
-          "title": "Senior Product Manager, Liquidity Management Services, GTB - Toronto (18-month contract)",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 0B4",
-          "postedAt": "2026-12-19T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-Product-Manager%2C-Liquidity-Management-Services%2C-GTB-Toronto-%2818-month-contract%29-ON-M5H-0B4/608230617/",
-          "priority": 11,
-          "role": "Senior Product Manager"
         },
         {
           "title": "Senior AI Security Product Manager",
@@ -295,7 +295,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-24T16:56:24.762Z",
+          "postedAt": "2026-11-25T16:57:52.814Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
