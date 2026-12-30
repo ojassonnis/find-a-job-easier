@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:39:15.641Z",
+  "updatedAt": "2026-12-30T21:07:30.748Z",
   "companies": [
     {
       "name": "RBC",
@@ -32,33 +32,9 @@
     {
       "name": "Scotiabank",
       "careersUrl": "https://jobs.scotiabank.com",
-      "status": "ok",
-      "jobs": [
-        {
-          "title": "Technical Business Analyst (xVA Technology)",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 1H1",
-          "postedAt": "2026-12-27T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-%28xVA-Technology%29-ON-M5H-1H1/606659917/",
-          "priority": 3,
-          "role": "Senior Business Analyst, Technology"
-        },
-        {
-          "title": "Virtual Workspace Engineering Director / Product Owner",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
-          "postedAt": "2026-12-25T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Virtual-Workspace-Engineering-Director-Product-Owner-ON-M1L-4S2/608441417/",
-          "priority": 4,
-          "role": "Product Owner"
-        },
-        {
-          "title": "Senior AI Security Product Manager",
-          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
-          "postedAt": "2026-12-24T00:00:00.000Z",
-          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-AI-Security-Product-Manager-ON/609256317/",
-          "priority": 14,
-          "role": "Product Manager"
-        }
-      ]
+      "status": "error",
+      "error": "HTTP 403 from jobs.scotiabank.com",
+      "jobs": []
     },
     {
       "name": "National Bank",
@@ -294,7 +270,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-29T17:39:10.781Z",
+          "postedAt": "2026-11-30T21:07:25.530Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
