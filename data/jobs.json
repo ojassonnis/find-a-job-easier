@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:07:30.748Z",
+  "updatedAt": "2026-12-31T17:38:16.440Z",
   "companies": [
     {
       "name": "RBC",
@@ -32,9 +32,33 @@
     {
       "name": "Scotiabank",
       "careersUrl": "https://jobs.scotiabank.com",
-      "status": "error",
-      "error": "HTTP 403 from jobs.scotiabank.com",
-      "jobs": []
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Virtual Workspace Engineering Director / Product Owner",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M1L 4S2",
+          "postedAt": "2026-12-25T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Virtual-Workspace-Engineering-Director-Product-Owner-ON-M1L-4S2/608441417/",
+          "priority": 4,
+          "role": "Product Owner"
+        },
+        {
+          "title": "Product Manager, Commercial Cards Market Management, Global Transaction Banking - Toronto",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA, M5H 0B4",
+          "postedAt": "2026-12-29T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Product-Manager%2C-Commercial-Cards-Market-Management%2C-Global-Transaction-Banking-Toronto-ON-M5H-0B4/609287317/",
+          "priority": 14,
+          "role": "Product Manager"
+        },
+        {
+          "title": "Senior AI Security Product Manager",
+          "location": "<span class=\"jobLocation\"> Toronto, ON, CA",
+          "postedAt": "2026-12-24T00:00:00.000Z",
+          "url": "https://jobs.scotiabank.com/job/Toronto-Senior-AI-Security-Product-Manager-ON/609256317/",
+          "priority": 14,
+          "role": "Product Manager"
+        }
+      ]
     },
     {
       "name": "National Bank",
@@ -270,7 +294,7 @@
         {
           "title": "Q2C Senior Business Analyst",
           "location": "Canada - Toronto",
-          "postedAt": "2026-11-30T21:07:25.530Z",
+          "postedAt": "2026-12-01T17:38:10.954Z",
           "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Q2C-Senior-Business-Analyst_JR366617",
           "priority": 3,
           "role": "Senior Business Analyst, Technology"
